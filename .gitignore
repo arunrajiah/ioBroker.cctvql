@@ -2,10 +2,7 @@ node_modules/
 *.log
 .commitinfo
 
-# Local AI assistant / OS / env files
-.claude/
-CLAUDE.md
-CLAUDE.local.md
+# Local OS / env files
 .mcp.json
 .DS_Store
 .env
