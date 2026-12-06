@@ -5,5 +5,6 @@
     "cctvql_host_help": "Nombre de host o dirección IP de su servidor cctvQL",
     "cctvql_polling": "Intervalo de sondeo de eventos (segundos)",
     "cctvql_port": "Puerto",
-    "cctvql_protocol": "Protocolo"
+    "cctvql_protocol": "Protocolo",
+    "localhost": "localhost"
 }

@@ -5,5 +5,6 @@
     "cctvql_host_help": "cctvQL 服务器的主机名或 IP 地址",
     "cctvql_polling": "事件轮询间隔（秒）",
     "cctvql_port": "端口",
-    "cctvql_protocol": "协议"
+    "cctvql_protocol": "协议",
+    "localhost": "localhost"
 }
