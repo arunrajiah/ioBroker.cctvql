@@ -80,8 +80,7 @@ on({ id: 'cctvql.0.query.answer', change: 'any' }, (obj) => {
 ---
 
 ## Changelog
-
-### **WORK IN PROGRESS**
+### 1.0.6 (2026-12-07)
 * Update @iobroker/testing to 6.3.4 and @iobroker/adapter-core to 3.4.3
 * Test with Node.js 22, 24 and 26
 * Dependabot auto-merge no longer uses pull_request_target
@@ -108,15 +107,6 @@ on({ id: 'cctvql.0.query.answer', change: 'any' }, (obj) => {
 * Update @alcalzone/release-script* to 5.2.x (checker E0036)
 * Require Node.js >= 24; update CI deploy job to node 24 (checker E3022)
 * Add i18n key for `placeholder` in jsonConfig host field (checker E5612)
-
-### 1.0.1 (2026-04-27)
-* Add bluefox as npm collaborator
-
-### 1.0.0 (2026-04-21)
-* Initial release — natural-language queries and event polling
-
----
-
 
 ## License
 

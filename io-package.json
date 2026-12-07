@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "cctvql",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "titleLang": {
       "en": "cctvQL",
       "de": "cctvQL",
@@ -69,6 +69,19 @@
       "config": "json"
     },
     "news": {
+      "1.0.6": {
+        "en": "Update @iobroker/testing to 6.3.4 and @iobroker/adapter-core to 3.4.3\nTest with Node.js 22, 24 and 26\nDependabot auto-merge no longer uses pull_request_target\nAdd the missing \"localhost\" translation key for the host placeholder\nUpdate axios and dev dependencies",
+        "de": "Update @iobroker/testing auf 6.3.4 und @iobroker/adapter-core auf 3.4.3\nTest mit Node.js 22, 24 und 26\nDependabot Auto-Merge nutzt pull_request_target nicht mehr\nDen fehlenden „localhost“ -Schlüssel für den Host-Platzhalter hinzufügen\nUpdates für Axios und Dev",
+        "ru": "Обновите @iobroker/testing до 6.3.4 и @iobroker/adapter-core до 3.4.3\nПротестируйте с помощью Node.js 22, 24 и 26\nАвтоматическое слияние Dependabot больше не использует pull_request_target\nДобавьте недостающий ключ перевода «localhost» для заполнителя хоста\nОбновите зависимости axios и разработчиков",
+        "pt": "Atualize @iobroker/testing para 6.3.4 e @iobroker/adapter-core para 3.4.3\nTeste com Node.js 22, 24 e 26\nDependabot automerge não usa mais pull_request_target\nAdicione a chave de tradução “localhost” ausente no marcador\nAtualize dependências axios e dev",
+        "nl": "Update @iobroker/testing naar 6.3.4 en @iobroker/adapter-core naar 3.4.3\nTest met Node.js 22, 24 en 26\nDe automatische samenvoeging van Dependabot maakt niet langer gebruik van pull_request_target\nVoeg de ontbrekende vertaalsleutel „localhost” toe voor de tijdelijke aanduiding voor de host\nAxios- en dev-afhankelijkheden bijwerken",
+        "fr": "Passez @iobroker/testing à 6.3.4 et @iobroker/adapter-core à 3.4.3\nTest avec Node.js 22, 24 et 26\nDependabot Auto-Merge n'utilise plus pull_request_target\nAjoutez la clé de traduction « localhost » manquante à l'espace hôte\nMettez à jour Axios et Dev Dev Dependencies",
+        "it": "Aggiorna @iobroker/testing a 6.3.4 e @iobroker/adapter-core a 3.4.3\nTest con Node.js 22, 24 e 26\nDependabot Auto Merge non usa più pull_request_target\nAggiunga la chiave «localhost» mancante per il segnaposto\nAggiorna axios e dev dipendenze",
+        "es": "Actualice @iobroker/testing a 6.3.4 y @iobroker/adapter-core a 3.4.3\nPruebe con Node.js 22, 24 y 26\nLa fusión automática del Dependabot ya no usa pull_request_target\nAñada la clave de traducción «localhost» que falta al marcador de host\nActualizar las dependencias de axios y dev",
+        "pl": "Zaktualizuj @iobroker/testing do wersji 6.3.4 i @iobroker/adapter-core do wersji 3.4.3\nPrzetestuj za pomocą Node.js 22, 24 i 26\nAutomatyczne scalanie zależne nie używa już pull_request_target\nDodaj brakujący klucz tłumaczenia „localhost” dla symbolu zastępczego hosta\nAktualizuj zależności aksjów i deweloperów",
+        "uk": "Оновлення @iobroker/testing до 6.3.4 та @iobroker/adapter-core до 3.4.3\nТест з Node.js 22, 24 і 26\nАвтоматичне злиття Dependabot більше не використовує pull_request_target\nДодайте відсутній ключ перекладу «localhost» для заповнювача хоста\nОновлення залежності axios та dev",
+        "zh-cn": "将 @iobroker/testing 更新到 6.3.4 并将 @iobroker/adapter-core 更新到 3.4.3\n使用 Node.js 22、24 和 26 进行测试\nDependabot 自动合并不再使用 pull_request_target\n为主机占位符添加缺失的 “localhost” 翻译密钥\n更新 axios 和开发依赖关系"
+      },
       "1.0.5": {
         "en": "Fix: remove spurious localhost i18n key, align pollingInterval UI minimum to 15 s, remove PTZ from descriptions",
         "de": "Fix: spuriösen localhost i18n-Schlüssel entfernt, pollingInterval UI-Minimum auf 15 s angepasst, PTZ aus Beschreibungen entfernt",
