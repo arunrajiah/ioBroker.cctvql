@@ -81,6 +81,13 @@ on({ id: 'cctvql.0.query.answer', change: 'any' }, (obj) => {
 
 ## Changelog
 
+### **WORK IN PROGRESS**
+* Update @iobroker/testing to 6.3.4 and @iobroker/adapter-core to 3.4.3
+* Test with Node.js 22, 24 and 26
+* Dependabot auto-merge no longer uses pull_request_target
+* Add the missing "localhost" translation key for the host placeholder
+* Update axios and dev dependencies
+
 ### 1.0.5 (2026-07-20)
 * Remove spurious `localhost` key from all 11 i18n translation files
 * Align polling interval UI minimum to 15 s (matches code floor)
